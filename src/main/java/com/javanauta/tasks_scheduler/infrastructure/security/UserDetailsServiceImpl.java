@@ -3,8 +3,7 @@ package com.javanauta.tasks_scheduler.infrastructure.security;
 
 
 
-import com.javanauta.customer.infrastructure.entity.Customer;
-import com.javanauta.customer.repository.CustomerRepository;
+
 import com.javanauta.tasks_scheduler.business.dto.CustomerDTO;
 import com.javanauta.tasks_scheduler.infrastructure.client.CustomerClient;
 import org.springframework.beans.factory.annotation.Autowired;
